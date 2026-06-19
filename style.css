@@ -1,0 +1,32 @@
+@keyframes slideIn {
+  from {
+    transform: translatey(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translatey(0);
+    opacity: 1;
+  }
+}
+@keyframes slideIn2 {
+  from {
+    transform: translatey(0);
+    opacity: 0;
+  }
+  to {
+    transform: translatey(-100%);
+    opacity: 1;
+  }
+}
+
+.card {
+  /* 1. Point this directly to your 'slideIn' keyframes instead of 'revealCard' */
+  animation: slideIn linear both;
+  
+  /* 2. Link the animation timeline directly to the scroll view */
+  animation-timeline: view(); 
+  
+  /* 3. Start animating exactly when 30% of the card enters the screen */
+  animation-range: entry 0% contain 10%; 
+}
+

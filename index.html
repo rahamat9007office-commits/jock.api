@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link href="https://googleapis.com" rel="stylesheet" />
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js"
+      integrity="sha512-6BTOlkauINO65nLhXhthZMtepgJSghyimIalb+crKRPhvhmsCdnIuGcVbR5/aQY2A+260iC1OPy1oCdB6pSSwQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loke-jocks</title>
+    <link rel="icon" type="image/png" href="img/image_b49e4ae6.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-[#F2F2F2]">
+    <nav
+      class="flex justify-between text-white pb-[10px] pt-[10px] bg-black items-center"
+    >
+      <div class="logo w-[5%] ml-[15px]">
+        <img src="img/image_b49e4ae6.png" alt="" class="rounded-full" />
+      </div>
+      <div class="menu w-[40%] group">
+        <ul class="flex justify-between capitalize text-[15px]">
+          <li class="hover:text-blue-500"><a href="#">home</a></li>
+          <li class="hover:text-blue-500"><a href="#">comedians</a></li>
+          <li class="hover:text-blue-500"><a href="#">videos</a></li>
+          <li class="hover:text-blue-500"><a href="#">jocks</a></li>
+          <li class="hover:text-blue-500"><a href="#">magazine</a></li>
+          <li class="hover:text-blue-500"><a href="#">laugh factory</a></li>
+          <li class="hover:text-blue-500"><a href="#">lagacy</a></li>
+        </ul>
+      </div>
+      <div class="right flex justify-between w-[20%] capitalize mr-[10px]">
+        <a
+          href="#"
+          class="text-red-900 text-[16px] font-[900] hover:text-blue-500"
+        >
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </a>
+        <a href="#" class="hover:text-blue-500"
+          >club & tickets<i class="fa-solid fa-chevron-down"></i
+        ></a>
+        <a href="#" class="hover:text-blue-500"
+          >contests<i class="fa-solid fa-chevron-down"></i
+        ></a>
+      </div>
+    </nav>
+    <section
+      class="banner w-full h-[150px] bg-gradient-to-b from-red-400 to-orange-500"
+    >
+      <h1
+        class="text-[#27F5EE] uppercase font-poppins text-[50px] font-[800] text-center"
+      >
+        jock of the day
+      </h1>
+      <h2
+        class="text-[#27F5EE] uppercase font-poppins text-[20px] font-[800] text-center"
+      >
+        Hightlights from around the web! <br />
+        Check in daily for more hilarious content
+      </h2>
+    </section>
+    <section
+      class="gap w-full h-[30px] border-[2px] border-black text-red-600 uppercase font-poppins text-[14px] font-[600] text-center"
+    >
+      <marquee behavior="infinite" direction="">
+        🔥 Joke 1: Why did the computer catch cold? It left its Windows open! 😂
+        😂 Joke 2: Semicolons track down bugs like detectives.
+      </marquee>
+    </section>
+    <section class="w-full h-[62vh] flex">
+      <div class="left w-[70%] bg-black">
+        <iframe
+          width="100%"
+          height="420vh"
+          src="https://www.youtube.com/embed/WX2uG8TkrGg?si=mYabqxRZFB7bsuB6"
+          title="YouTube video player"
+          frameborder="0"
+          allow="
+            accelerometer;
+            autoplay;
+            clipboard-write;
+            encrypted-media;
+            gyroscope;
+            picture-in-picture;
+            web-share;
+          "
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <div class="right w-[30%]">
+        <h1 class="w-full mb-[30px] text-[25px] font-[900] text-[#460FBD]">
+          wanna see a jock ? <br />
+          <i class="fa-regular fa-hand-point-down text-[40px] mt-[10px]"></i
+          >click the button here!
+        </h1>
+        <a
+          href="#"
+          id="getjock"
+          class="cursor-pointer w-full text-[15px] font-[900] text-[#460FBD] uppercase p-[10px] bg-gradient-to-b from-red-500 to-orange-500"
+          >get a jock</a
+        >
+        <div class="box mt-[20px] border-black border-[2px]">
+          <h2
+            id="jock"
+            class="w-full p-[15px] text-[25px] font-[900] text-[#460FBD]"
+          ></h2>
+          <h2
+            id="jock2"
+            class="w-full p-[15px] text-[25px] font-[900] text-[#460FBD]"
+          ></h2>
+        </div>
+      </div>
+    </section>
+    <section class="flex justify-between w-full">
+      <div class="list w-[20%] m-[20px] p-[15px] bg-white rounded-[10px]">
+        <h1 class="text-[18px] font-[900] uppercase">jock library</h1>
+        <ul>
+          <li class="p-[10px] hover:text-orange-500 font-[700]">
+            <a href="#"> <i class="fa-solid fa-bullhorn"></i>Latest Jokes</a>
+          </li>
+          <li class="p-[10px] hover:text-orange-500 font-[700]">
+            <a href="#"> <i class="fa-solid fa-fire"></i> Popular Jokes</a>
+          </li>
+          <li class="p-[10px] hover:text-orange-500 font-[700]">
+            <a href="#"> <i class="fa-solid fa-tv"></i> Joke of the Day</a>
+          </li>
+          <li class="p-[10px] hover:text-orange-500 font-[700]">
+            <a href="#" class="">
+              <i class="fa-solid fa-horse"></i> Animal Jokes</a
+            >
+          </li>
+          <li class="p-[10px] hover:text-orange-500 font-[700]">
+            <a href="#">
+              <i class="fa-regular fa-face-grin-tears"></i> Blonde Jokes</a
+            >
+          </li>
+          <li class="p-[10px] hover:text-orange-500 font-[700]">
+            <a href="#"> <i class="fa-solid fa-ban"></i> Boycott These Jokes</a>
+          </li>
+          <li class="p-[10px] hover:text-orange-500 font-[700]">
+            <a href="#"> <i class="fa-solid fa-broom"></i> Clean Jokes</a>
+          </li>
+          <li class="p-[10px] hover:text-orange-500 font-[700]">
+            <a href="#">
+              <i class="fa-solid fa-people-group"></i> Family Jokes</a
+            >
+          </li>
+          <li class="p-[10px] hover:text-orange-500 font-[700]">
+            <a href="#"> <i class="fa-solid fa-bowl-rice"></i> Food Jokes</a>
+          </li>
+          <li class="p-[10px] hover:text-orange-500 font-[700]">
+            <a href="#"> <i class="fa-solid fa-plane"></i> Holiday Jokes</a>
+          </li>
+        </ul>
+      </div>
+      <div class="fromyou w-[40%]">
+        <h1 class="pt-[15px] text-orange-500 text-[18px] font-[900] uppercase">
+          jocks from you
+        </h1>
+        <div class="card m-[20px] p-[15px] bg-white rounded-[10px]">
+          <h3>Anonymous</h3>
+          <p class="p-[10px] w-[70%]">
+            Five out of six people agree that Russian Roulette is safe.
+          </p>
+          <div class="icons text-end p-[10px]">
+            <a href="#">😂 1.6k laughs</a>
+            <a href="#"><i class="fa-solid fa-share-from-square"></i>shares</a>
+          </div>
+        </div>
+        <div class="card m-[20px] p-[15px] bg-white rounded-[10px]">
+          <h3>Anonymous</h3>
+          <p class="p-[10px] w-[70%]">
+            Yo mamma so skinny she uses a corn chip for a hang glider
+          </p>
+          <div class="icons text-end p-[10px]">
+            <a href="#">😂 13 laughs</a>
+            <a href="#"><i class="fa-solid fa-share-from-square"></i>shares</a>
+          </div>
+        </div>
+        <div class="card m-[20px] p-[15px] bg-white rounded-[10px]">
+          <h3>bablub048</h3>
+          <p class="p-[10px] w-[70%]">
+            What do you call a guy who’s really loud? Mike.
+          </p>
+          <div class="icons text-end p-[10px]">
+            <a href="#">😂 0 laughs</a>
+            <a href="#"><i class="fa-solid fa-share-from-square"></i>shares</a>
+          </div>
+        </div>
+      </div>
+      <div class="sidebanner w-[30%]">
+        <img
+          src="img/side banner.png"
+          alt=""
+          class="cursor-pointer w-[90%] mt-[50px] object-cover border-[3px] border-[#F7F7F7] rounded-[10px]"
+        />
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
